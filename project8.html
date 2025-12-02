@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photography Portfolio</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background: #333; color: white; padding: 10px 20px; text-align: center; }
+    nav { background: #555; display: flex; justify-content: center; gap: 15px; padding: 10px 0; }
+    nav a { color: white; text-decoration: none; padding: 8px 15px; }
+    nav a:hover { background: #777; }
+    .gallery { display: flex; flex-wrap: wrap; gap: 10px; padding: 20px; justify-content: center; }
+    .category { flex: 0 0 30%; box-shadow: 0 0 5px #ccc; text-align: center; }
+    .category img { width: 100%; height: auto; }
+    .category h3 { margin: 10px 0; }
+    .booking { background: #f4f4f4; padding: 20px; max-width: 400px; margin: 20px auto; box-shadow: 0 0 5px #ccc; }
+    .booking h2 { text-align: center; }
+    .booking form { display: flex; flex-direction: column; gap: 10px; }
+    .booking label { font-weight: bold; }
+    .booking input, .booking select, .booking textarea { padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+    .booking button { padding: 10px; background: #333; color: white; border: none; cursor: pointer; border-radius: 4px; }
+    .booking button:hover { background: #555; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Photography Portfolio</h1>
+  </header>
+  <nav>
+    <a href="#weddings">Weddings</a>
+    <a href="#portraits">Portraits</a>
+    <a href="#nature">Nature</a>
+  </nav>
+
+  <section class="gallery" id="weddings">
+    <div class="category">
+      <img src="https://th.bing.com/th/id/OIP.h-2BnZm0ABamC3mEVVCn0gHaHa?w=183&h=183&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Wedding 1"/>
+      <h3>Wedding Photography</h3>
+    </div>
+    <div class="category">
+      <img src="https://th.bing.com/th/id/OIP.soEEouWTccq90E8AYOjkCQHaFP?w=237&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Wedding 2"/>
+      <h3>Wedding Photography</h3>
+    </div>
+    <div class="category">
+      <img src="https://th.bing.com/th/id/OIP.HIxkvF93rnL0ab-V9fW40gHaEK?w=207&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Wedding 3"/>
+      <h3>Wedding Photography</h3>
+    </div>
+  </section>
+
+  <section class="gallery" id="portraits">
+    <div class="category">
+      <img src="data:image/webp;base64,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" alt="Portrait 1"/>
+      <h3>Portrait Photography</h3>
+    </div>
+    
+      
+    
+</section>
+
+  
+
+  <section class="booking">
+    <h2>Book a Photography Session</h2>
+    <form>
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="category">Photography Category</label>
+      <select id="category" name="category" required>
+        <option value="">Select a category</option>
+        <option value="weddings">Weddings</option>
+        <option value="portraits">Portraits</option>
+        <option value="nature">Nature</option>
+      </select>
+
+      <label for="date">Preferred Date</label>
+      <input type="date" id="date" name="date" required />
+
+      <label for="message">Additional Details</label>
+      <textarea id="message" name="message" rows="3"></textarea>
+
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+</body>
+</html>
